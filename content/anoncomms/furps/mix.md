@@ -17,7 +17,7 @@
 13. The libp2p mix protocol's payload encryption preserves payload integrity
 14. A standalone Logos Mix module encapsulates the Logos libp2p module with nim-libp2p-mix, RLN-based DoS protection, and cover traffic for Logos Core services
 15. Applications can route libp2p request-response messages over mix via the Logos Mix module API
-16. Mix nodes maintain a local reputation record for peers
+16. Nodes can configure a trust level for peers that results in locally-weighted path selection
 17. Nodes generate cover traffic at a Poisson rate rather than a constant rate so that cover and real traffic are indistinguishable in timing
 18. Nodes select mix paths according to the anonymity and communication requirements of each message or session
 19. Nodes monitor the health of their mix node pool using loop cover traffic and exclude nodes that appear not to forward traffic from path selection
@@ -25,6 +25,9 @@
 21. A single module packaging Mix together with Logos Delivery can operate as an intermediate mix node, an entry node, or an exit node
 22. Logos Delivery routes Lightpush over Mix within the combined Mix and Delivery module acting as entry and exit node
 23. The combined Mix and Delivery module manages its libp2p connections according to a published connection management strategy
+24. Nodes can reuse path choices across the messages of a session so that the chance of selecting a fully compromised path does not keep growing with the number of messages sent
+25. Applications can choose between path selection profiles that trade anonymity against path diversity and availability
+26. Long-lived services can maintain a bounded set of active paths that rotate over time, limiting cumulative exposure to compromised paths over the service lifetime
 
 ## Usability
 
@@ -54,6 +57,7 @@
 24. Basic mix key rotation for forward secrecy is published in a specification
 25. A connection management strategy for libp2p-based Logos modules, covering Mix and Logos Delivery, is published
 26. The feasibility of a separate mix network with message-size differentiation for storage-like use cases is researched and published
+27. Improved path selection for sessions and long-lived services is published in a specification
 
 ## Reliability
 
