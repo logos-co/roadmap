@@ -15,6 +15,7 @@ that forms the foundation of all Logos (and Status) RLN integrations
 - [Testnet v0.2](/anoncomms/roadmap/testnet_v0.2/zerokit_v0.2.md)
 - [Testnet v0.3](/anoncomms/roadmap/testnet_v0.3/zerokit_v0.3.md)
 - [Testnet v0.4](/anoncomms/roadmap/testnet_v0.4/zerokit_v0.4.md)
+- [Testnet v0.5](/anoncomms/roadmap/testnet_v0.5/zerokit_v0.5.md)
 
 
 ## Risks

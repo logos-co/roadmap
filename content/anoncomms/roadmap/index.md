@@ -134,6 +134,7 @@ Features critical for the testnet:
 Non-critical features explored within testnet scope:
 
 - [ ] [Service Discovery Testnet v0.5 Deliverables](/anoncomms/roadmap/testnet_v0.5/discovery_v0.5.md)
+- [ ] [Zerokit Testnet v0.5 Deliverables](/anoncomms/roadmap/testnet_v0.5/zerokit_v0.5.md)
 
 ### Testnet v0.6
 
