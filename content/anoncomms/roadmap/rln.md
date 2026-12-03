@@ -24,6 +24,7 @@ and maintaining consistent specifications.
 - [Testnet v0.3](/anoncomms/roadmap/testnet_v0.3/rln_v0.3.md)
 - [Testnet v0.4](/anoncomms/roadmap/testnet_v0.4/rln_v0.4.md)
 - [Testnet v0.5](/anoncomms/roadmap/testnet_v0.5/rln_v0.5.md)
+- [Testnet v0.6](/anoncomms/roadmap/testnet_v0.6/rln_v0.6.md)
 - [Mainnet](/anoncomms/roadmap/mainnet/rln_mainnet.md)
 
 Future work in this track, include:
