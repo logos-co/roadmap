@@ -36,20 +36,6 @@
 **Checklist**:
 - [ ] Specs: link to specs and/or API definition
 
-### [Runtime checks for resource/hash function combinations](https://github.com/logos-co/anoncomms-pm/issues/100)
-
-**Owner**: AnonComms Zerokit
-
-**FURPS**:
-
-- U6. The hash function selection (Poseidon vs Poseidon2) is exposed via the runtime configuration enum
-- R1. Poseidon2 proofs verify correctly and Poseidon behavior remains unchanged when Poseidon2 is enabled
-- R2. A mismatch between the configured resources and hash function is reported with a specific error at validation time rather than as a generic invalid proof
-
-**Checklist**:
-- [ ] Code: link to GitHub issues/PRs/Epic
-- [ ] Docs: links to README.md or other docs
-
 ### [Static analysis of Poseidon and Poseidon2 circuits](https://github.com/logos-co/anoncomms-pm/issues/101)
 
 **Owner**: AnonComms Zerokit
