@@ -12,6 +12,7 @@
 8. De-MLS obtains the current time through a caller-provided WallClock service instead of hardcoded debug timer values
 9. A messaging group can recover from steward liveness failures by triggering a new steward list election
 10. De-MLS orders MLS commits over SDS, assuming group members are honest but possibly faulty
+11. SDS is correctly tuned for de-MLS commit ordering, so that commits reach finality within a reasonable time
 
 ## Usability
 

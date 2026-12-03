@@ -130,6 +130,7 @@ Features critical for the testnet:
 - [ ] [Identity Track Testnet v0.5 Deliverables](/anoncomms/roadmap/testnet_v0.5/identity_v0.5.md)
 - [ ] [Mix Testnet v0.5 Deliverables](/anoncomms/roadmap/testnet_v0.5/mix_v0.5.md)
 - [ ] [RLN Testnet v0.5 Deliverables](/anoncomms/roadmap/testnet_v0.5/rln_v0.5.md)
+- [ ] [De-MLS Testnet v0.5 Deliverables](/anoncomms/roadmap/testnet_v0.5/de-mls_v0.5.md)
 
 Non-critical features explored within testnet scope:
 
