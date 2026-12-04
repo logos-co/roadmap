@@ -6,14 +6,14 @@ date: 2026-10-29
 github: https://github.com/logos-messaging/pm/issues/521
 ---
 
-**Targets**: Testnet v0.5
+**Targets**: after Testnet v0.5
 
 **Resources Required**:
 - Delivery Team
 - AnonComms
 - DST
 
-[RLN on Logos Blockchain](2026-add-support-for-rln-on-lee) was delivered in Testnet v0.3, but not tested at scale. RLN is moving to its own zone on Logos Blockchain, so DST validation waits until it runs there.
+[RLN on Logos Blockchain](2026-add-support-for-rln-on-lee) was delivered in Testnet v0.3, but not tested at scale. RLN is moving to its own zone on Logos Blockchain, so DST validation waits until it runs there. RLN validation on `logos.test` is planned for mid-February 2027, see [RLN on Logos Blockchain — Traffic Measured](2026-rln-traffic-measured.md).
 
 ## Dependencies
 
