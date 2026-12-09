@@ -40,12 +40,6 @@ To start a conversation with someone, Logos Chat needs their account: an Account
 
 ## Deliverables
 
-### Integrate the account registry in Logos Chat
-
-**Owner**: Chat Team
-
-Logos Chat reads and publishes the AccountLog through the account registry client.
-
 ### Use the account registry in the Chat module
 
 **Owner**: Chat Team
