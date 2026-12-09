@@ -27,7 +27,7 @@ The rest of the architecture work is collected as a time-boxed maintenance task 
 
 | Risk                               | (Accept, Own, Mitigation)                                                                                                                                   |
 | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Breaking change for every consumer | The `createNode` configuration changes. Keep the old format as an adaptor for one release, and migrate the Delivery module, Go bindings and fleets in v0.43. |
+| Breaking change for every consumer | The `createNode` configuration changes. Migrate the Delivery module, Go bindings and fleets in v0.43. Testnet v0.5 is the last release that accepts breaking configuration changes. |
 | Collides with the new module       | The Delivery module for the [new Logos Core](/logoscore/roadmap/core-c3a.md) wraps the same configuration. Share the plan with Logos Core early.                     |
 
 ## Deliverables

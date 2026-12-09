@@ -21,7 +21,7 @@ Enabling RLN validation on `logos.test` is planned for mid-February 2027, after 
 - [ ] A Grafana dashboard of the `logos.test` fleet shows the rate of messages with and without an RLN proof.
 - [ ] The dashboard shows the number of content topics that are fully migrated, partially migrated and not migrated to RLN.
 
-A content topic is fully migrated when all its messages seen in a time window carry an RLN proof, partially migrated when some do, and not migrated when none do.
+A content topic is fully migrated when all its messages seen in 24h carry an RLN proof, partially migrated when some do, and not migrated when none do.
 
 ## Risks
 
