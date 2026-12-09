@@ -38,7 +38,7 @@ Logos Delivery is a decentralized network, but a node joins it through the boots
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Discovery is moving          | Peer discovery moves to the discovery plugin and to the libp2p module of Logos Core. Keep the peer cache in `logos-delivery`, independent of discovery.  |
 | Stale peers                  | A cache of dead peers slows the node down. Keep only peers the node was connected to, and expire them.                                                 |
-| Peer cache privacy           | The peer cache shows which peers a device talked to and when. Keep only what is needed, and let the client choose where it is stored.                   |
+| Peer cache privacy           | The peer cache shows which peers a device talked to and when. Keep only what is needed.                   |
 | Short cycle                  | The ENR tree is the smallest deliverable. Infra publishes it and the preset URLs ship in v0.42, before the end-of-year break.                           |
 
 ## Deliverables
@@ -62,7 +62,5 @@ Logos Delivery is a decentralized network, but a node joins it through the boots
 **Owner**: Delivery Team
 
 Edge and Core nodes remember the peers they were connected to and use them after a restart, together with the bootstrap nodes. Enabled by default.
-
-The peer cache storage is pluggable, with a default implementation. The client chooses it: `logosdeliverynode`, `logos-delivery-module`, or another application using `liblogosdelivery`.
 
 **Done when**: The second exit criterion is covered by an automated test.
