@@ -11,9 +11,9 @@ github:
 **Resources Required**:
 - 1 Delivery engineer
 - AnonComms, for Kademlia bootstrap
-- Fleet operators, for the DNS records
+- Infra Team, for the DNS records
 
-Logos Delivery is a decentralized network, but a node joins it through the bootstrap nodes of its preset. These are a short static list compiled into `logos-delivery`: when they are down, a restarted node cannot find the network, and changing them needs a new release. After this milestone, a node that was connected before finds the network again without the bootstrap nodes, and the list of bootstrap nodes can change without a release.
+Logos Delivery is a decentralized network, but a node joins it through the bootstrap nodes of its preset. These are a short static list compiled into `logos-delivery`: when they are down, a restarted node cannot find the network, and changing them needs a new release. After this milestone, a node that was connected before finds the network again without the bootstrap nodes, and the list of bootstrap nodes can change without a release. Bootstrap nodes are still consulted on every start, and the peer cache is always kept up to date.
 
 ## Exit criteria
 
@@ -23,15 +23,14 @@ Logos Delivery is a decentralized network, but a node joins it through the boots
 
 ## Decisions
 
-| Question                                                                              | Owner         | Decide by  |
-| ------------------------------------------------------------------------------------- | ------------- | ---------- |
-| Is the peer cache needed for Edge nodes, Core nodes, or both?                         | Delivery Team | 2027-01-08 |
-| Who signs and publishes the ENR tree, and how is it updated when the fleet changes?   | Delivery Team | 2027-01-08 |
+| Question                                              | Owner         | Decide by  |
+| ----------------------------------------------------- | ------------- | ---------- |
+| Is the default peer cache storage encrypted at rest?  | Delivery Team | 2027-01-08 |
 
 ## Dependencies
 
 - **AnonComms**: `/dnsaddr` support in Kademlia bootstrap.
-- **Fleet operators**: publish the ENR tree and the `/dnsaddr` records in DNS, and keep them up to date.
+- **Infra Team**: publishes the ENR tree and the `/dnsaddr` records in DNS, and keeps them up to date. The Delivery Team drives the process.
 
 ## Risks
 
@@ -39,7 +38,8 @@ Logos Delivery is a decentralized network, but a node joins it through the boots
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Discovery is moving          | Peer discovery moves to the discovery plugin and to the libp2p module of Logos Core. Keep the peer cache in `logos-delivery`, independent of discovery.  |
 | Stale peers                  | A cache of dead peers slows the node down. Keep only peers the node was connected to, and expire them.                                                 |
-| Short cycle                  | The DNS ENR tree is small and goes first, so the fleet change can be deployed before the end-of-year break.                                            |
+| Peer cache privacy           | The peer cache shows which peers a device talked to and when. Keep only what is needed, and let the client choose where it is stored.                   |
+| Short cycle                  | The ENR tree is the smallest deliverable. Infra publishes it and the preset URLs ship in v0.42, before the end-of-year break.                           |
 
 ## Deliverables
 
@@ -61,6 +61,8 @@ Logos Delivery is a decentralized network, but a node joins it through the boots
 
 **Owner**: Delivery Team
 
-Nodes remember the peers they were connected to and use them after a restart, including Edge nodes started through `liblogosdelivery`. Enabled by default.
+Edge and Core nodes remember the peers they were connected to and use them after a restart, together with the bootstrap nodes. Enabled by default.
+
+The peer cache storage is pluggable, with a default implementation. The client chooses it: `logosdeliverynode`, `logos-delivery-module`, or another application using `liblogosdelivery`.
 
 **Done when**: The second exit criterion is covered by an automated test.

@@ -25,7 +25,6 @@ github: https://github.com/logos-messaging/pm/issues/527
 | Risk                           | (Accept, Own, Mitigation)                                                                     |
 | ------------------------------ | --------------------------------------------------------------------------------------------- |
 | DST findings late in the cycle | Run the first DST pass in the first half of the cycle, so there is time to fix what it finds. |
-| Sign-off with open issues      | DST may not sign off with P1 issues open. Then the sign-off moves to the next release.        |
 | Security review findings       | Several [security findings](2026-delivery-maintenance-testnet-v05.md) are in Store Sync. Triage them before the DST pass. |
 
 ## Deliverables
