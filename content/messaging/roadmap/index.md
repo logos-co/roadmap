@@ -91,7 +91,6 @@ Reliable group chats are the main goal of Logos Chat at the moment. This is rese
 - [ ] [Delivery RLN on LEZ — Traffic Measured](2026-rln-traffic-measured.md)
 - [ ] [Chat — Conversations Persisted](2026-chat-conversations-persisted.md)
 - [ ] [Chat — Groups and Direct Conversations Hardened](2026-chat-conversations-hardened.md)
-- [ ] [Chat — Permissionless Accounts](2026-chat-permissionless-accounts.md)
 
 ### Required for Mainnet
 

@@ -13,8 +13,6 @@ github:
 
 [Chat — Accounts Persisted](2026-chat-accounts-persisted.md) made the account survive a restart, but a user still cannot continue a conversation after it. After this milestone, 1:1 and group conversations continue after a restart.
 
-It is also a prerequisite of [Chat — Permissionless Accounts](2026-chat-permissionless-accounts.md): an installation that is created again on every start cannot be recorded on chain every time.
-
 ## FURPS
 
 - [Logos Chat](/messaging/furps/application/chat_sdk.md): F6, F7
