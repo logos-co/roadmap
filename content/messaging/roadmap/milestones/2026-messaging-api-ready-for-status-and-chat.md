@@ -11,22 +11,38 @@ github: https://github.com/logos-messaging/pm/issues/520
 **Resources Required**:
 - Delivery Team
 
-Status and Logos Chat are the first applications built on the Messaging API, and they need features beyond General Availability. This milestone collects them, starting with message priorities. More deliverables are added as the integrations surface them.
+Status and Logos Chat are the first applications built on the Messaging API, and they need features beyond General Availability. This milestone collects them. More deliverables are added as the integrations surface them.
+
+## Exit criteria
+
+- [ ] An application can learn the maximum message size before sending, for each anonymity level.
+- [ ] An application is told when a message was not sent through Mix.
+- [ ] `nim-sds` does not lose a message because of a bloom filter false positive.
+
+## Risks
+
+| Risk                      | (Accept, Own, Mitigation)                                                                                                         |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| SDS changes break Status  | Status Communities run `nim-sds` in production. Changes of this release keep the wire format, and are tested against `status-go`.  |
 
 ## Deliverables
 
-### [Add message priorities](https://github.com/logos-messaging/pm/issues/500)
+### [Messaging API exposes message size limits to applications](https://github.com/logos-messaging/pm/issues/522)
 
 **Owner**: Delivery Team
 
-Applications set a priority on each message they send, and the send queue is ordered by it. Needed for the [Status integration](2026-status-logos-delivery-integration) ([#488](https://github.com/logos-messaging/pm/issues/488)) and later for Logos Chat. `logos-delivery-go` implementation MAY be used for reference.
+Applications segment messages above the network limit themselves, so the Messaging API tells them the limits and fails oversized messages cleanly.
 
-**Done when**: `send` accepts a priority, and under rate limiting higher-priority messages leave the queue first.
+**Done when**: the Messaging API reports the maximum payload size per anonymity level ([logos-delivery#4688](https://github.com/logos-messaging/logos-delivery/issues/4688)), and reports whether a `Preferred` message was sent through Mix ([logos-delivery#4690](https://github.com/logos-messaging/logos-delivery/issues/4690)). Both are available in the Go bindings and in the Delivery module.
 
-### [Harden SDS-Repair](https://github.com/logos-messaging/pm/issues/523)
+### [Make `nim-sds` follow the SDS specification](https://github.com/logos-messaging/nim-sds/issues/136)
 
 **Owner**: Delivery Team
 
-Harden SDS-Repair in `nim-sds`, so Status and Logos Chat can rely on it to recover missed messages from other participants.
+The four priority gaps between `nim-sds` and the [SDS specification](https://lip.logos.co/anoncomms/raw/sds.html), in this order:
+- "possibly acknowledged" state ([nim-sds#139](https://github.com/logos-messaging/nim-sds/issues/139)), so that a bloom filter false positive does not drop a message from the outgoing buffer
+- Lamport clock ([nim-sds#137](https://github.com/logos-messaging/nim-sds/issues/137))
+- ephemeral messages ([nim-sds#143](https://github.com/logos-messaging/nim-sds/issues/143))
+- own messages ignored, separate resend periods ([nim-sds#142](https://github.com/logos-messaging/nim-sds/issues/142))
 
-**Done when**: known SDS-Repair issues are fixed, and repair is covered by tests under message loss and churn.
+**Done when**: the first two are released. The other two are delivered if capacity allows.
