@@ -1,0 +1,50 @@
+name: deploy
+
+on:
+  push:
+    branches: [v5]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-v5
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GIT_AUTHOR_NAME: status-im-auto
+      GIT_AUTHOR_EMAIL: auto@status.im
+      GIT_COMMITTER_NAME: status-im-auto
+      GIT_COMMITTER_EMAIL: auto@status.im
+      DEPLOY_BRANCH: gh-pages
+      DEPLOY_DOMAIN: roadmap.logos.co
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 #v6
+        with:
+          fetch-depth: 0
+
+      - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 #v31.11.5
+        with:
+          github_access_token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Deps
+        run: |
+          nix develop --command npm ci
+          nix develop --command npx quartz plugin install
+
+      - name: Build
+        run: nix develop --command npx quartz build
+
+      - name: Build metadata
+        run: |
+          cat > public/build.json <<EOF
+          {"commit":"${GITHUB_SHA}","branch":"${GITHUB_REF_NAME}","run":"${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}","timestamp":"$(date -u +%FT%TZ)"}
+          EOF
+
+      - name: Publish
+        run: nix develop --command ghp-import -f -b "${DEPLOY_BRANCH}" -c "${DEPLOY_DOMAIN}" -p public
