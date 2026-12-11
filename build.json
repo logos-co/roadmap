@@ -1,15 +1,1 @@
-{
-    "timestamp": "2026-11-10T13:10:36Z",
-    "git": {
-        "commit": "aee2995c3773f9b8d69ff9a40a5a3a15e1500cde",
-        "branch": "origin/v5",
-        "url": "git@github.com:logos-co/roadmap.git"
-    },
-    "build": {
-        "id": "1200",
-        "number": "1200",
-        "name": "website/roadmap.logos.co",
-        "slave": "linux-01",
-        "url": "https://ci.infra.status.im/job/website/job/roadmap.logos.co/1200/"
-    }
-}
+{"commit":"6db9ede71760396370e065e070abd51560ca372b","branch":"v5","run":"https://github.com/logos-co/roadmap/actions/runs/48798860349","timestamp":"2026-12-11T14:08:33Z"}
