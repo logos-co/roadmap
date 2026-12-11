@@ -89,6 +89,8 @@ Reliable group chats are the main goal of Logos Chat at the moment. This is rese
 - [ ] [Delivery — Resilient to Fleet Downtime](2026-delivery-fleet-downtime-resistance.md)
 - [ ] [Delivery Store Sync — DST Signed Off](2026-store-sync-dst-signed-off.md)
 - [ ] [Delivery RLN on LEZ — Traffic Measured](2026-rln-traffic-measured.md)
+- [ ] [Chat — Conversations Persisted](2026-chat-conversations-persisted.md)
+- [ ] [Chat — Groups and Direct Conversations Hardened](2026-chat-conversations-hardened.md)
 
 ### Required for Mainnet
 
