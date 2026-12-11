@@ -10,6 +10,8 @@ tags:
   - zcash
   - monero
   - lez
+  - blockchain
+  - sdk
   - uplink
   - mobile
 ---
@@ -29,6 +31,8 @@ The team is currently working on the following tracks:
 7. [Basecamp Enhancements and Maintenance](/logoscore/roadmap/basecamp.md): new Basecamp features, the move to a single UI app type, and bug fixes.
 8. [Design System](/logoscore/roadmap/design-system.md): theming and mobile readiness.
 9. [Mobile Support](/logoscore/roadmap/mobile-support.md): Logos apps on mobile devices (Android and iOS).
+10. [Logos Blockchain SDK](/logoscore/roadmap/blockchain-sdk.md): Node and Wallet integration APIs and SDK for Logos Blockchain.
+11. [LEZ SDK](/logoscore/roadmap/lez-sdk.md): Node and Wallet integration APIs and SDK for the Logos Execution Zone (LEZ).
 
 ## Testnet Milestones
 
@@ -87,6 +91,8 @@ Basecamp & Apps:
 Logos Core:
 
 - [ ] [Logos Core CDDL Contract Commitment Architecture v0.5 Deliverables](/logoscore/roadmap/testnet_v0.5/core-c3a_v0.5.md)
+- [ ] [Logos Blockchain SDK v0.5 Deliverables](/logoscore/roadmap/testnet_v0.5/blockchain-sdk_v0.5.md)
+- [ ] [LEZ SDK v0.5 Deliverables](/logoscore/roadmap/testnet_v0.5/lez-sdk_v0.5.md)
 
 Basecamp & Apps:
 
