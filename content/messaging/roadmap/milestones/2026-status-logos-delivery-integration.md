@@ -17,6 +17,7 @@ Status replaces go-waku with Logos Delivery, consumed through the Messaging API.
 2. **Build and link** — `libsds` and `liblogosdelivery` built through Nimble and linked into `status-go` and `status-app` on every platform
 3. **Close the Messaging API gaps** — every feature `status-go` relies on is implemented in Logos Delivery or explicitly dropped
 4. **Replace go-waku** — switch `status-go` to Logos Delivery behind its transport, then delete go-waku
+5. **Clean up** — remove what the switch makes redundant in `status-go`
 
 ## Related milestones
 
@@ -92,3 +93,11 @@ Close the gaps between what `status-go` uses today and what the Messaging API of
 - Depends on the build and Messaging API gaps deliverables for the cutover; the seam and adapter can start earlier
 
 **Done when**: `status-go` runs on Logos Delivery by default, the Go and functional suites pass on it, and go-waku is gone from `go.mod`.
+
+### [Clean up status-go after the Logos Delivery cutover](https://github.com/logos-messaging/pm/issues/531)
+
+- Remove the go-waku-era workarounds and the app-level logic Logos Delivery makes redundant
+- Take history from Logos Delivery's history backfill instead of `status-go`'s own fetching
+- Pin `nim-sds`, `logos-delivery` and their Go bindings to releases
+
+**Done when**: the cleanup tracked in `status-go` is done and history comes from Logos Delivery.
