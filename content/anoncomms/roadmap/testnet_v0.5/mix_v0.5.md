@@ -1,4 +1,4 @@
-# Mix Track: Testnet v0.5 (TBD: anoncomms-pm milestone)
+# [Mix Track: Testnet v0.5](https://github.com/logos-co/anoncomms-pm/milestone/33)
 
 **Track:** [Mix Track](/anoncomms/roadmap/mix.md)
 
@@ -9,18 +9,20 @@
 **Resources Required**:
 - `2` AnonComms Mix developers
 - Storage Team ownership of relevant deliverables (see below)
+- Messaging Delivery Team support for the combined Mix and Delivery module
+
+Hidden services are specified in this milestone. Their implementation (Mix FURPS F11, F12) is deferred to a later milestone.
 
 ## Deliverables
 
-### Specify and implement path selection with pool health monitoring (TBD: anoncomms-pm issue)
+### [Specify and implement Poisson-rate cover traffic generation](https://github.com/logos-co/anoncomms-pm/issues/87)
 
 **Owner**: AnonComms Mix
 
 **FURPS**:
 
-- F18. Nodes select mix paths according to the anonymity and communication requirements of each message or session
-- F19. Nodes monitor the health of their mix node pool using loop cover traffic and exclude nodes that appear not to forward traffic from path selection
-- U23. Path selection with pool health monitoring is published in a specification
+- F17. Nodes generate cover traffic at a Poisson rate rather than a constant rate so that cover and real traffic are indistinguishable in timing
+- U20. Poisson-rate cover traffic generation is published in a specification
 
 **Checklist**:
 - [ ] Specs: link to specs and/or API definition
@@ -28,40 +30,58 @@
 - [ ] Dogfood: link to dogfooding session/artefact
 - [ ] Docs: links to README.md or other docs
 
-### Implement local reputation mechanism (TBD: anoncomms-pm issue)
-
-**Owner**: AnonComms Mix
-
-**FURPS**:
-
-- F16. Mix nodes maintain a local reputation record for peers
-
-**Checklist**:
-- [ ] Code: link to GitHub issues/PRs/Epic
-- [ ] Dogfood: link to dogfooding session/artefact
-- [ ] Docs: links to README.md or other docs
-
-### Implement hidden services (TBD: anoncomms-pm issue)
+### [Specify hidden services and research provider anonymity techniques](https://github.com/logos-co/anoncomms-pm/issues/43)
 
 **Owner**: Storage Team (primary), AnonComms Mix (support)
 
 **FURPS**:
 
-- F11. Providers can anonymously register as a hidden service
-- F12. Clients can discover and anonymously access hidden services
+- U10. The protocol allowing hidden service provisioning, discovery and access is published in a specification
+- U17. The anonymity limitations of the mix hidden services approach and alternative provider anonymity techniques are evaluated and published
 
 **Checklist**:
-- [ ] Code: link to GitHub issues/PRs/Epic
-- [ ] Dogfood: link to dogfooding session/artefact
+- [ ] Specs: link to specs and/or API definition
 - [ ] Docs: links to README.md or other docs
 
-### Implement the connection management strategy in the Mix and Delivery module (TBD: anoncomms-pm issue)
+### [Specify and implement a basic connection management strategy for the Mix and Delivery module](https://github.com/logos-co/anoncomms-pm/issues/104)
 
 **Owner**: AnonComms Mix (primary), Messaging Delivery (support)
 
 **FURPS**:
 
 - F23. The combined Mix and Delivery module manages its libp2p connections according to a published connection management strategy
+- U25. A connection management strategy for libp2p-based Logos modules, covering Mix and Logos Delivery, is published
+
+**Checklist**:
+- [ ] Specs: link to specs and/or API definition
+- [ ] Code: link to GitHub issues/PRs/Epic
+- [ ] Dogfood: link to dogfooding session/artefact
+- [ ] Docs: links to README.md or other docs
+
+### Specify and implement improved path selection for sessions and long-lived services (TBD: anoncomms-pm issue)
+
+**Owner**: Storage Team (primary), AnonComms Mix (support)
+
+**FURPS**:
+
+- F24. Nodes can reuse path choices across the messages of a session so that the chance of selecting a fully compromised path does not keep growing with the number of messages sent
+- F25. Applications can choose between path selection profiles that trade anonymity against path diversity and availability
+- F26. Long-lived services can maintain a bounded set of active paths that rotate over time, limiting cumulative exposure to compromised paths over the service lifetime
+- U27. Improved path selection for sessions and long-lived services is published in a specification
+
+**Checklist**:
+- [ ] Specs: link to specs and/or API definition
+- [ ] Code: link to GitHub issues/PRs/Epic
+- [ ] Dogfood: link to dogfooding session/artefact
+- [ ] Docs: links to README.md or other docs
+
+### Implement locally-weighted path selection based on configured peer trust levels (TBD: anoncomms-pm issue)
+
+**Owner**: AnonComms Mix
+
+**FURPS**:
+
+- F16. Nodes can configure a trust level for peers that results in locally-weighted path selection
 
 **Checklist**:
 - [ ] Code: link to GitHub issues/PRs/Epic

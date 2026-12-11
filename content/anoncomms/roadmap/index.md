@@ -114,7 +114,6 @@ Non-critical features explored within testnet scope:
 Features critical for the testnet:
 
 - [ ] [Service Discovery Testnet v0.4 Deliverables](/anoncomms/roadmap/testnet_v0.4/discovery_v0.4.md)
-- [ ] [Identity Track Testnet v0.4 Deliverables](/anoncomms/roadmap/testnet_v0.4/identity_v0.4.md)
 - [ ] [Mix Testnet v0.4 Deliverables](/anoncomms/roadmap/testnet_v0.4/mix_v0.4.md)
 - [ ] [Oracle Testnet v0.4 Deliverables](/anoncomms/roadmap/testnet_v0.4/oracle_v0.4.md)
 - [ ] [RLN Testnet v0.4 Deliverables](/anoncomms/roadmap/testnet_v0.4/rln_v0.4.md)
@@ -128,12 +127,27 @@ Non-critical features explored within testnet scope:
 
 Features critical for the testnet:
 
+- [ ] [Identity Track Testnet v0.5 Deliverables](/anoncomms/roadmap/testnet_v0.5/identity_v0.5.md)
 - [ ] [Mix Testnet v0.5 Deliverables](/anoncomms/roadmap/testnet_v0.5/mix_v0.5.md)
 - [ ] [RLN Testnet v0.5 Deliverables](/anoncomms/roadmap/testnet_v0.5/rln_v0.5.md)
+- [ ] [De-MLS Testnet v0.5 Deliverables](/anoncomms/roadmap/testnet_v0.5/de-mls_v0.5.md)
+- [ ] [Oracle Testnet v0.5 Deliverables](/anoncomms/roadmap/testnet_v0.5/oracle_v0.5.md)
 
 Non-critical features explored within testnet scope:
 
 - [ ] [Service Discovery Testnet v0.5 Deliverables](/anoncomms/roadmap/testnet_v0.5/discovery_v0.5.md)
+- [ ] [Zerokit Testnet v0.5 Deliverables](/anoncomms/roadmap/testnet_v0.5/zerokit_v0.5.md)
+
+### Testnet v0.6
+
+Features critical for the testnet:
+
+- [ ] [Mix Testnet v0.6 Deliverables](/anoncomms/roadmap/testnet_v0.6/mix_v0.6.md)
+- [ ] [RLN Testnet v0.6 Deliverables](/anoncomms/roadmap/testnet_v0.6/rln_v0.6.md)
+
+Non-critical features explored within testnet scope:
+
+- [ ] [Service Discovery Testnet v0.6 Deliverables](/anoncomms/roadmap/testnet_v0.6/discovery_v0.6.md)
 
 ### Mainnet
 
