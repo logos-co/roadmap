@@ -11,12 +11,14 @@ github: https://github.com/logos-messaging/pm/issues/408
 - 1 Delivery engineer (50% of work)
 - 1 Status engineer (50% of work)
 
-Status replaces go-waku with Logos Delivery, consumed through the Messaging API. The old nwaku relay integration has been removed and `liblogosdelivery` builds for mobile. The remaining plan:
+Status replaces go-waku with Logos Delivery, consumed through the Messaging API. The plan:
 
-1. **Prepare the network** — move Status to a shape the Messaging API can serve
-2. **Build and link** — `libsds` and `liblogosdelivery` built through Nimble and linked into `status-go` and `status-app` on every platform
-3. **Close the Messaging API gaps** — every feature `status-go` relies on is implemented in Logos Delivery or explicitly dropped
-4. **Replace go-waku** — switch `status-go` to Logos Delivery behind its transport, then delete go-waku
+1. **Remove the old nwaku integration** and **support mobile platforms** in `logos-delivery`
+2. **Prepare the network** — move Status to a shape the Messaging API can serve
+3. **Build and link** — `libsds` and `liblogosdelivery` built through Nimble and linked into `status-go` and `status-app` on every platform
+4. **Close the gaps** — every feature `status-go` relies on is implemented in Logos Delivery or explicitly dropped
+5. **Replace go-waku** — switch `status-go` to Logos Delivery behind its transport, signed off by DST, then delete go-waku
+6. **Clean up** — remove the go-waku-era workarounds from `status-go`
 
 ## Related milestones
 
@@ -28,7 +30,7 @@ Status replaces go-waku with Logos Delivery, consumed through the Messaging API.
 | Risk                        | (Accept, Own, Mitigation)                                                                                               |
 | --------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | Go bindings for C libraries | `status-go` needs Go bindings for Logos Delivery C-bindings. Extra development work.                                     |
-| Messaging API gaps          | `status-go` relies on features the Messaging API lacks. Tracked and resolved in the Messaging API gaps deliverable.     |
+| Messaging API gaps          | `status-go` relies on features the Messaging API lacks. Tracked and resolved in the gaps deliverable.                   |
 | Cross-platform builds       | Nimble builds must work on all desktop and mobile platforms and in every CI. `nim-sds` trials the integration first.   |
 | DST blocked on discovery    | DST testing of Logos Delivery in Status is blocked by a discovery issue. Needs resolution before meaningful benchmarking. |
 
@@ -57,7 +59,6 @@ Status replaces go-waku with Logos Delivery, consumed through the Messaging API.
 - Stop using the WakuMessage `version` field
 - Add a `status.prod` preset to Logos Delivery
 - Run the Status test fleets on Logos Delivery
-- Bound `status.prod` store retention to 30 days, so hash-only store queries stay cheap
 
 **Done when**: Status sends and listens on shard 32 only, and Logos Delivery can join the Status network with its preset.
 
@@ -69,10 +70,11 @@ Status replaces go-waku with Logos Delivery, consumed through the Messaging API.
 
 **Done when**: `status-go` and `status-app` build with both libraries on Linux, macOS, Windows, Android and iOS, and all their CI jobs are green.
 
-### [Messaging API: close the gaps Status needs](https://github.com/logos-messaging/pm/issues/488)
+### [Logos Delivery: close the gaps Status needs](https://github.com/logos-messaging/pm/issues/488)
 
 Close the gaps between what `status-go` uses today and what the Messaging API offers, so the adapter needs no workarounds:
 
+- Set the WakuMessage `version` on send
 - Node info (ENR, listen addresses, peer ID, version)
 - Store peer auto-selection
 - Send retry owned by Logos Delivery
@@ -80,7 +82,10 @@ Close the gaps between what `status-go` uses today and what the Messaging API of
 - Send priority: keep or drop
 - OS connectivity hint: keep or drop
 - `send` returns the message hash the envelope monitor needs
-- Pause/Resume for mobile backgrounding
+- The kernel API and the `message_queued` event are available through the Go bindings
+- Build `liblogosdelivery` without RLN
+- External storage for the message store
+- Idle and background API for mobile Edge nodes: pause, resume, network change
 
 **Done when**: every item is implemented in Logos Delivery or explicitly dropped.
 
@@ -88,7 +93,18 @@ Close the gaps between what `status-go` uses today and what the Messaging API of
 
 - Replace go-waku with Logos Delivery behind the `status-go` transport
 - Both backends compile; the choice is runtime config, not a build tag
+- [DST signs off](https://github.com/logos-messaging/pm/issues/517) the Logos Delivery backend against the go-waku baseline, with no P0/P1 regressions
+- [Fix the issues](https://github.com/logos-messaging/pm/issues/530) found after the integration, on desktop and mobile
 - Delete go-waku once the switch is done
-- Depends on the build and Messaging API gaps deliverables for the cutover; the seam and adapter can start earlier
+- Depends on the build and gaps deliverables for the cutover; the seam and adapter can start earlier
 
 **Done when**: `status-go` runs on Logos Delivery by default, the Go and functional suites pass on it, and go-waku is gone from `go.mod`.
+
+### [Clean up status-go after the Logos Delivery cutover](https://github.com/logos-messaging/pm/issues/531)
+
+- Remove the go-waku-era workarounds and the app-level logic that Logos Delivery makes redundant
+- Take history from the Logos Delivery history backfill instead of `status-go` history fetching
+- Pin `nim-sds`, `logos-delivery` and their Go bindings to releases
+- Depends on replacing go-waku
+
+**Done when**: `status-go` has no go-waku-era workarounds left, and the Logos Delivery stack is pinned to releases.

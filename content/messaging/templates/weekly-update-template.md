@@ -144,17 +144,17 @@ title: 2026-MM-DD Messaging Weekly
   - next:
   - blockers:
 
-- [[Deliverable] Status: build and link Logos Delivery in status-go and status-app](https://github.com/logos-messaging/pm/issues/487)
-  - achieved:
-  - next:
-  - blockers:
-
-- [[Deliverable] Messaging API: close the gaps Status needs](https://github.com/logos-messaging/pm/issues/488)
+- [[Deliverable] Logos Delivery: close the gaps Status needs](https://github.com/logos-messaging/pm/issues/488)
   - achieved:
   - next:
   - blockers:
 
 - [[Deliverable] Status: replace go-waku with Logos Delivery in status-go](https://github.com/logos-messaging/pm/issues/489)
+  - achieved:
+  - next:
+  - blockers:
+
+- [[Deliverable] Status: clean up status-go after the logos-delivery cutover](https://github.com/logos-messaging/pm/issues/531)
   - achieved:
   - next:
   - blockers:
