@@ -6,6 +6,8 @@
 
 ## Deliverables
 
+- [ ] Wallet and Explorer in one app, with Alisher's new designs (carried over from v0.4)
+- [ ] The unified app runs its backend as a core module and asks and answers through `intents_module`
 - [ ] Wallet fully integrated with the LEZ programs
 - [ ] Explorer on live data
 - [ ] Ship the unified LEZ app; retire the separate Explorer
