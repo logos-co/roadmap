@@ -87,6 +87,6 @@ Reliable group chats are the main goal of Logos Chat at the moment. This is rese
 - [Chat — General Availability](2026-chat-general-availability)
 - [Logos Core Integration — Phase 4](2026-logos-core-integration-phase-4.md)
 - [Support Mobile Platforms](2026-support-mobile-platforms)
-- [Status: Logos Delivery Integration](2026-status-logos-delivery-integration)
+- [Status: Logos Delivery Integration](2026-status-logos-delivery-integration.md)
 - [Status: Logos Chat Integration](2026-status-logos-chat-integration)
 - Security audit (internal security team review followed by external audit)
