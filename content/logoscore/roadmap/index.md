@@ -12,6 +12,7 @@ tags:
   - lez
   - uplink
   - mobile
+  - web
 ---
 
 ## Roadmap Overview
@@ -29,6 +30,7 @@ The team is currently working on the following tracks:
 7. [Basecamp Enhancements and Maintenance](/logoscore/roadmap/basecamp.md): new Basecamp features, the move to a single UI app type, and bug fixes.
 8. [Design System](/logoscore/roadmap/design-system.md): theming and mobile readiness.
 9. [Mobile Support](/logoscore/roadmap/mobile-support.md): Logos apps on mobile devices (Android and iOS).
+10. [Web Pages in Apps](/logoscore/roadmap/web-pages.md): web pages inside an app's tab, served by the app's own backend.
 
 ## Testnet Milestones
 
@@ -94,4 +96,5 @@ Basecamp & Apps:
 - [ ] [LEZ App Go-Live v0.5 Deliverables](/logoscore/roadmap/testnet_v0.5/lez_v0.5.md)
 - [ ] [Basecamp Enhancements and Maintenance v0.5 Deliverables](/logoscore/roadmap/testnet_v0.5/basecamp_v0.5.md)
 - [ ] [Design System v0.5 Deliverables](/logoscore/roadmap/testnet_v0.5/design-system_v0.5.md)
+- [ ] [Web Pages in Apps v0.5 Deliverables](/logoscore/roadmap/testnet_v0.5/web-pages_v0.5.md)
 - [ ] [Mobile Support v0.5 Deliverables](/logoscore/roadmap/testnet_v0.5/mobile-support_v0.5.md)
