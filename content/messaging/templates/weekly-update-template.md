@@ -149,7 +149,7 @@ title: 2026-MM-DD Messaging Weekly
   - next:
   - blockers:
 
-- [[Deliverable] Status: replace go-waku with Logos Delivery in status-go](https://github.com/logos-messaging/pm/issues/489)
+- [[Deliverable] Status: replace logos-delivery-go with Logos Delivery in status-go](https://github.com/logos-messaging/pm/issues/489)
   - achieved:
   - next:
   - blockers:
