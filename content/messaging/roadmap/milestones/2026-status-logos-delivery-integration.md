@@ -11,14 +11,12 @@ github: https://github.com/logos-messaging/pm/issues/408
 - 1 Delivery engineer (50% of work)
 - 1 Status engineer (50% of work)
 
-Status replaces go-waku with Logos Delivery, consumed through the Messaging API. The plan:
+Status replaces go-waku with Logos Delivery, consumed through the Messaging API. The old nwaku relay integration has been removed and `liblogosdelivery` builds for mobile. The remaining plan:
 
-1. **Remove the old nwaku integration** and **support mobile platforms** in `logos-delivery`
-2. **Prepare the network** — move Status to a shape the Messaging API can serve
-3. **Build and link** — `libsds` and `liblogosdelivery` built through Nimble and linked into `status-go` and `status-app` on every platform
-4. **Close the gaps** — every feature `status-go` relies on is implemented in Logos Delivery or explicitly dropped
-5. **Replace go-waku** — switch `status-go` to Logos Delivery behind its transport, signed off by DST, then delete go-waku
-6. **Clean up** — remove the go-waku-era workarounds from `status-go`
+1. **Prepare the network** — move Status to a shape the Messaging API can serve
+2. **Build and link** — `libsds` and `liblogosdelivery` built through Nimble and linked into `status-go` and `status-app` on every platform
+3. **Close the Messaging API gaps** — every feature `status-go` relies on is implemented in Logos Delivery or explicitly dropped
+4. **Replace go-waku** — switch `status-go` to Logos Delivery behind its transport, then delete go-waku
 
 ## Related milestones
 
@@ -30,7 +28,7 @@ Status replaces go-waku with Logos Delivery, consumed through the Messaging API.
 | Risk                        | (Accept, Own, Mitigation)                                                                                               |
 | --------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | Go bindings for C libraries | `status-go` needs Go bindings for Logos Delivery C-bindings. Extra development work.                                     |
-| Messaging API gaps          | `status-go` relies on features the Messaging API lacks. Tracked and resolved in the gaps deliverable.                   |
+| Messaging API gaps          | `status-go` relies on features the Messaging API lacks. Tracked and resolved in the Messaging API gaps deliverable.     |
 | Cross-platform builds       | Nimble builds must work on all desktop and mobile platforms and in every CI. `nim-sds` trials the integration first.   |
 | DST blocked on discovery    | DST testing of Logos Delivery in Status is blocked by a discovery issue. Needs resolution before meaningful benchmarking. |
 
