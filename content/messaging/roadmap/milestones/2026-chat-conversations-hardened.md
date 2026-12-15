@@ -3,7 +3,7 @@ title: Chat — Groups and Direct Conversations Hardened
 tags:
   - messaging-milestone
 date: 2026-12-03
-github:
+github: https://github.com/logos-messaging/pm/issues/548
 ---
 
 **Targets**: Testnet v0.5
@@ -25,7 +25,7 @@ It is one more step towards reliable group chats, see [group reliability](/messa
 
 ## Deliverables
 
-### Let the user trigger fork recovery
+### [Let the user trigger fork recovery](https://github.com/logos-messaging/pm/issues/549)
 
 **Owner**: Chat Team
 
@@ -33,7 +33,7 @@ Also known as the "Big Red Button": a user action in the Chat UI that runs [fork
 
 **Done when**: The action is available in the Chat module and Chat UI.
 
-### Add DirectV2 for 1:1 conversations
+### [Add DirectV2 for 1:1 conversations](https://github.com/logos-messaging/pm/issues/550)
 
 **Owner**: Chat Team
 
@@ -41,7 +41,7 @@ A new type of 1:1 conversation, built on the current version of group conversati
 
 **Done when**: The Chat module and Chat UI create DirectV2 conversations, and the recipient gets the same conversation type ([logos-chat#374](https://github.com/logos-messaging/logos-chat/issues/374)).
 
-### Add founding signers
+### [Add founding signers](https://github.com/logos-messaging/pm/issues/551)
 
 **Owner**: Chat Team
 
@@ -49,7 +49,7 @@ The members a group is created with are committed without waiting for finality.
 
 **Done when**: The Chat module creates groups with their founding members committed at once.
 
-### Complete SDS with forward secrecy
+### [Complete SDS with forward secrecy](https://github.com/logos-messaging/pm/issues/552)
 
 **Owner**: Chat Team
 

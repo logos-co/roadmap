@@ -3,7 +3,7 @@ title: Chat — Conversations Persisted
 tags:
   - messaging-milestone
 date: 2026-12-03
-github:
+github: https://github.com/logos-messaging/pm/issues/546
 ---
 
 **Targets**: Testnet v0.5
@@ -30,7 +30,7 @@ github:
 
 MLS group state, SDS state and the conversation type are stored.
 
-### Expose persisted conversations in the Chat module and Chat UI
+### [Expose persisted conversations in the Chat module and Chat UI](https://github.com/logos-messaging/pm/issues/547)
 
 **Owner**: Chat Team
 
