@@ -29,17 +29,17 @@ github: https://github.com/logos-messaging/pm/issues/529
 
 ## Deliverables
 
-### [Release `logos-delivery` v0.42](https://github.com/logos-messaging/logos-delivery/milestone/28)
+### [Release `logos-delivery` v0.42](https://github.com/logos-messaging/pm/issues/535)
 
 **Owner**: Delivery Team
 
-Due 2026-12-18. `logos-delivery-module` follows it.
+Due 2026-12-18, tracked in the [v0.42 milestone](https://github.com/logos-messaging/logos-delivery/milestone/28). `logos-delivery-module` follows it.
 
-### [Release `logos-delivery` v0.43](https://github.com/logos-messaging/logos-delivery/milestone/29)
+### [Release `logos-delivery` v0.43](https://github.com/logos-messaging/pm/issues/536)
 
 **Owner**: Delivery Team
 
-Due 2027-01-29. `logos-delivery-module` follows it.
+Due 2027-01-29, tracked in the [v0.43 milestone](https://github.com/logos-messaging/logos-delivery/milestone/29). `logos-delivery-module` follows it.
 
 ### [Maintenance backlog](https://github.com/logos-messaging/pm/issues/529)
 
@@ -47,8 +47,8 @@ Due 2027-01-29. `logos-delivery-module` follows it.
 
 Bugs and small improvements, tracked as sub-issues of the milestone.
 
-### [Triage Security findings](https://github.com/logos-co/audit-reports/issues?q=is:issue+state:open+label:repo:logos-delivery)
+### [Triage Security findings](https://github.com/logos-messaging/pm/issues/537)
 
 **Owner**: Delivery Team
 
-Findings reported by the Logos security team for `logos-delivery` and `nim-sds`. Each finding is answered: fixed, already fixed, not applicable, or planned for a release. Planned fixes are tracked as issues in the affected repository.
+[Findings](https://github.com/logos-co/audit-reports/issues?q=is:issue+state:open+label:repo:logos-delivery) reported by the Logos security team for `logos-delivery` and `nim-sds`. Each finding is answered: fixed, already fixed, not applicable, or planned for a release. Planned fixes are tracked as issues in the affected repository.

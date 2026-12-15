@@ -3,7 +3,7 @@ title: Delivery — Resilient to Fleet Downtime
 tags:
   - messaging-milestone
 date: 2026-12-03
-github:
+github: https://github.com/logos-messaging/pm/issues/538
 ---
 
 **Targets**: Testnet v0.5
@@ -43,13 +43,13 @@ Logos Delivery is a decentralized network, but a node joins it through the boots
 
 ## Deliverables
 
-### Add a DNS ENR tree to the `logos.dev` and `logos.test` presets
+### [Add a DNS ENR tree to the `logos.dev` and `logos.test` presets](https://github.com/logos-messaging/pm/issues/539)
 
 **Owner**: Delivery Team, Infra Team
 
 **Done when**: Both presets carry an `enrtree://` URL, and a node started with an outdated static list of bootstrap nodes connects to the network.
 
-### Deploy and support `/dnsaddr` for Kademlia bootstrap nodes
+### [Deploy and support `/dnsaddr` for Kademlia bootstrap nodes](https://github.com/logos-messaging/pm/issues/540)
 
 **Owner**: Delivery Team, AnonComms Team, Infra Team
 
@@ -57,7 +57,7 @@ Logos Delivery is a decentralized network, but a node joins it through the boots
 
 **Done when**: Both presets list their Kademlia bootstrap nodes as `/dnsaddr` addresses, and a node connects to the network after a bootstrap node is replaced, without a new release.
 
-### Remember peers across restarts
+### [Remember peers across restarts](https://github.com/logos-messaging/pm/issues/541)
 
 **Owner**: Delivery Team
 

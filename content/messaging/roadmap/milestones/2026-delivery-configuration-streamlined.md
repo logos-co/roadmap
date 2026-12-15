@@ -32,7 +32,7 @@ The rest of the architecture work is collected as a time-boxed maintenance task 
 
 ## Deliverables
 
-### Agree on the configuration design
+### [Agree on the configuration design](https://github.com/logos-messaging/pm/issues/532)
 
 **Owner**: Delivery Team
 
@@ -40,13 +40,13 @@ Resolve [logos-delivery#4900](https://github.com/logos-messaging/logos-delivery/
 
 **Done when**: The agreed design and its reasoning are recorded in the discussion.
 
-### Implement the configuration in `logos-delivery`
+### [Implement the configuration in `logos-delivery`](https://github.com/logos-messaging/pm/issues/533)
 
 **Owner**: Delivery Team
 
 **Done when**: The node binary, `liblogosdelivery` and the Nim API build the configuration through the same code path, and the old formats are adaptors on top of it.
 
-### Migrate the consumers
+### [Migrate the consumers](https://github.com/logos-messaging/pm/issues/534)
 
 **Owner**: Delivery Team
 

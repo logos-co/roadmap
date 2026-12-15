@@ -3,7 +3,7 @@ title: RLN on Logos Blockchain — Traffic Measured
 tags:
   - messaging-milestone
 date: 2026-12-03
-github:
+github: https://github.com/logos-messaging/pm/issues/542
 ---
 
 **Targets**: Testnet v0.5
@@ -31,19 +31,19 @@ A content topic is fully migrated when all its messages seen in 24h carry an RLN
 
 ## Deliverables
 
-### Count messages with and without an RLN proof
+### [Count messages with and without an RLN proof](https://github.com/logos-messaging/pm/issues/543)
 
 **Owner**: Delivery Team
 
 **Done when**: `logos-delivery` reports both counts while RLN validation is disabled, and the metric is released in v0.42.
 
-### Count content topics by migration state
+### [Count content topics by migration state](https://github.com/logos-messaging/pm/issues/544)
 
 **Owner**: Delivery Team
 
 **Done when**: `logos-delivery` reports the number of fully migrated, partially migrated and not migrated content topics while RLN validation is disabled, and the metric is released in v0.42.
 
-### Add the dashboard for `logos.test`
+### [Add the dashboard for `logos.test`](https://github.com/logos-messaging/pm/issues/545)
 
 **Owner**: Delivery Team + fleet operators
 
