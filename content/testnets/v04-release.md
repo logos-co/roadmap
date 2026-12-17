@@ -3,6 +3,8 @@ title: "Testnet version 0.4: release notes"
 tags: testnet
 ---
 
+> **Corrected 2026-12-16.** These notes were written before the release. Three items they listed did not ship in v0.4, or shipped only on the `logos.dev` network: Mix cover traffic, Mix key rotation on the testnet, and in-app Basecamp updates. The affected lines are marked below.
+
 ## Blockchain
 
 ### Logos Execution Zone
@@ -19,7 +21,7 @@ tags: testnet
 
 ## Storage
 
-- **Faster downloads over mix**: Improved download performance.
+- **Faster downloads over mix**: The download path over Mix was reworked. Mix is off by default in the Storage module, and measurements of the speed-up are not yet published ([logos-storage-pm#35](https://github.com/logos-storage/logos-storage-pm/issues/35)).
 - **Naming service**: A stable identifier can point to updated content as its CID changes.
 - Automatic discovery of Mix and DHT proxies, replacing manual pool configuration.
 
@@ -40,9 +42,10 @@ tags: testnet
 
 - **RLN membership allocation service**: End-to-end allocation of testnet memberships, with pluggable authentication.
   - Separate registry and allocation service for Mix memberships.
-- **Combined Mix and Delivery module**: Deployable as an entry, exit, or intermediate node.
-  - Basic key rotation for forward secrecy.
-  - Poisson-rate cover traffic generation.
+- **Mix in Delivery**: Mix runs inside the Delivery module. Chat sends through Mix by default when the node holds a Mix membership, and over relay otherwise.
+  - Deploying the combined module as an entry, exit, or intermediate node is still in progress ([anoncomms-pm#91](https://github.com/logos-co/anoncomms-pm/issues/91), [logos-delivery-module#183](https://github.com/logos-co/logos-delivery-module/issues/183)).
+  - Basic key rotation for forward secrecy: implemented, and enabled on the `logos.dev` network only. The `logos.test` preset, which Chat uses, does not rotate Mix keys yet.
+  - Poisson-rate cover traffic generation: not in this release. It moved to a later testnet ([anoncomms-pm#87](https://github.com/logos-co/anoncomms-pm/issues/87)).
 - Service Discovery: Delivery plugin integration and a simplified module API.
 - De-MLS: `libchat` integration hardened against malformed messages and repeated membership operations.
 - Oracle: Price fetching from multiple independent sources and basic dispute detection.
@@ -53,7 +56,8 @@ tags: testnet
 - **Bitcoin Wallet and Bitcoin Node** (`bitcoind`), with supporting modules.
 - **Zcash Wallet and Zcash Node** (`zebrad`), with supporting modules.
 - Revamped Signer: Shared by the Ethereum and Bitcoin wallets, with a unified Keystore and Keycard support.
-- Basecamp: Standalone app launching, a new UI backend path, download-source selection, package signature checks, trusted-key management, and in-app updates.
+- Basecamp: Standalone app launching, a new UI backend path, download-source selection, package signature checks, and trusted-key management.
+  - In-app Basecamp updates are not in this release ([logos-basecamp#319](https://github.com/logos-co/logos-basecamp/issues/319)).
 
 ## Logos Core
 
