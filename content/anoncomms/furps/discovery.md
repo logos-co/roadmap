@@ -12,6 +12,7 @@
 8. Service discovery correctly discovers peers advertising a sparse service in a topology of a thousand nodes
 9. The service discovery module advertises only signed extensible peer records provided by consuming modules and never publishes a record of its own
 10. A consuming module can refresh its advertised record in place when its addresses or services change
+11. The waiting time for advertisement registration does not penalise the legitimate colocation of multiple services or modules at the same IP address
 
 ## Usability
 
@@ -35,6 +36,9 @@
 18. A survey of anonymisation techniques applicable to DHT-based service discovery, including the Octopus protocol and mix-based approaches, is published
 19. A roadmap for introducing anonymity properties into service discovery, including dependencies on the libp2p mix protocol, is published
 20. The service discovery module exposes a minimal synchronous API for advertising, discovering and looking up services
+21. An analysis of service discovery benchmark and simulation results, with proposed improvements to the implementation and protocol, is published
+22. The service discovery implementation and specification are updated to address findings from benchmarks and simulations
+23. The feasibility of reintroducing random-walk discovery to complement service-based discovery, for robustness and wider exposure to the whole network, is investigated and published
 
 ## Reliability
 
@@ -45,6 +49,7 @@
 1. Service discovery integrated in Logos Delivery provides comparable performance to discv5 when all nodes support the same service
 2. Service discovery integrated in Logos Delivery performs better than discv5 to find a sparse service
 3. The limits of the service discovery module in number of advertised services and number of advertisements are measured and documented
+4. Sparse service lookup with service discovery is benchmarked against discv5 under a range of network conditions
 
 ## Supportability
 

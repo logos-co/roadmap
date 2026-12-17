@@ -27,13 +27,15 @@
 5. The identity library is integrated into a working Logos Chat module deployed to Logos Core.
 6. The registry is implemented on the Logos Blockchain (as an LEZ program or as a dedicated Identity Zone).
 7. The registry backend choice on the Logos Blockchain (LEZ program vs dedicated Identity Zone) is evaluated and documented.
+8. Logos Chat can add its chat key to the holder's account log in the on-chain registry.
+9. Logos Chat can look up a contact's account in the on-chain registry.
 
 <!-- ──────── post-mainnet ──────── -->
 
-8. The EoI format and disclosure model is published in a specification.
-9. The CAIP-122 binding for Logos identities is published in a specification.
-10. Holder-defined account recovery policies are published in a specification.
-11. The provenance log protocol is published in a specification.
+10. The EoI format and disclosure model is published in a specification.
+11. The CAIP-122 binding for Logos identities is published in a specification.
+12. Holder-defined account recovery policies are published in a specification.
+13. The provenance log protocol is published in a specification.
 
 ## Reliability
 

@@ -8,30 +8,63 @@
 
 **Resources Required**:
 - 2 developers for 8 weeks
+- DST team ownership of relevant deliverables (see below)
 
 ## Deliverables
 
-### [Publish a research post on service discovery for the Logos research blog](https://github.com/logos-co/anoncomms-pm/issues/67)
+### Investigate benchmark and simulation results and propose improvements to the service discovery implementation and protocol (TBD: anoncomms-pm issue)
 
 **Owner**: AnonComms Discovery
 
 **FURPS**:
 
-- U16. A research post introducing the service discovery protocol and its implementation, including DST performance results, is published on the Logos research blog
-
-**Checklist**:
-- [ ] Docs: links to README.md or other docs
-
-### [Research and publish an anonymity roadmap for service discovery](https://github.com/logos-co/anoncomms-pm/issues/68)
-
-**Owner**: AnonComms Discovery
-
-**FURPS**:
-
-- U17. An analysis enumerating privacy-leaking actions in the service discovery protocol is published
-- U18. A survey of anonymisation techniques applicable to DHT-based service discovery, including the Octopus protocol and mix-based approaches, is published
-- U19. A roadmap for introducing anonymity properties into service discovery, including dependencies on the libp2p mix protocol, is published
+- U21. An analysis of service discovery benchmark and simulation results, with proposed improvements to the implementation and protocol, is published
 
 **Checklist**:
 - [ ] Specs: link to specs and/or API definition
+- [ ] Docs: links to README.md or other docs
+
+### Implement service discovery improvements identified from benchmarks and simulations (TBD: anoncomms-pm issue)
+
+This deliverable starts from the one finding already known, the waiting time penalty for services colocated at the same IP address.
+Further findings are expected from ongoing simulations and may need implementation, specification or protocol changes.
+
+**Owner**: AnonComms Discovery
+
+**FURPS**:
+
+- F11. The waiting time for advertisement registration does not penalise the legitimate colocation of multiple services or modules at the same IP address
+- U22. The service discovery implementation and specification are updated to address findings from benchmarks and simulations
+
+**Checklist**:
+- [ ] Code: link to GitHub issues/PRs/Epic
+- [ ] Dogfood: link to dogfooding session/artefact
+- [ ] Docs: links to README.md or other docs
+
+### Benchmark service discovery against discv5 in more sophisticated simulations (TBD: anoncomms-pm issue)
+
+This deliverable continues the Testnet v0.4 benchmarking with more sophisticated simulations, including sparse service lookup under different conditions.
+
+**Owner**: DST Team (primary), AnonComms Discovery (support)
+
+**FURPS**:
+
+- P1. Service discovery integrated in Logos Delivery provides comparable performance to discv5 when all nodes support the same service
+- P2. Service discovery integrated in Logos Delivery performs better than discv5 to find a sparse service
+- P4. Sparse service lookup with service discovery is benchmarked against discv5 under a range of network conditions
+- S2. Logos Delivery with integrated service discovery can be validated and benchmarked in large-scale DST simulations
+
+**Checklist**:
+- [ ] Code: link to GitHub issues/PRs/Epic
+- [ ] Docs: links to README.md or other docs
+
+### Investigate reintroducing random-walk discovery to complement service-based discovery (TBD: anoncomms-pm issue)
+
+**Owner**: AnonComms Discovery
+
+**FURPS**:
+
+- U23. The feasibility of reintroducing random-walk discovery to complement service-based discovery, for robustness and wider exposure to the whole network, is investigated and published
+
+**Checklist**:
 - [ ] Docs: links to README.md or other docs
