@@ -15,57 +15,6 @@ title: 2026-MM-DD Messaging Weekly
 
 # Logos Delivery
 
-## [Messaging API — General Availability](2026-messaging-api-ga.md)
-
-- [[Deliverable] Messaging API reliability and scale validation with DST](https://github.com/logos-messaging/pm/issues/429)
-  - achieved:
-  - next:
-  - blockers:
-
-- [[Deliverable] Address Messaging API issues found by DST](https://github.com/logos-messaging/pm/issues/498)
-  - achieved:
-  - next:
-  - blockers:
-
-- [[Deliverable] Finalize Messaging API send and subscribe behaviour](https://github.com/logos-messaging/pm/issues/526)
-  - achieved:
-  - next:
-  - blockers:
-
-## [Delivery — Released Monthly](2026-delivery-released-monthly.md)
-
-- [[Deliverable] Release `logos-delivery` v0.40](https://github.com/logos-messaging/pm/issues/501)
-  - achieved:
-  - next:
-  - blockers:
-
-- [[Deliverable] Release `logos-delivery` v0.41](https://github.com/logos-messaging/pm/issues/502)
-  - achieved:
-  - next:
-  - blockers:
-
-## [Delivery — Technical Debt Halved](2026-delivery-technical-debt-halved.md)
-
-- [[Deliverable] Bump dependencies](https://github.com/logos-messaging/pm/issues/485)
-  - achieved:
-  - next:
-  - blockers:
-
-- [[Deliverable] Fix the CI setup](https://github.com/logos-messaging/pm/issues/503)
-  - achieved:
-  - next:
-  - blockers:
-
-- [[Deliverable] Treat compile warnings as errors](https://github.com/logos-messaging/pm/issues/504)
-  - achieved:
-  - next:
-  - blockers:
-
-- [[Deliverable] Close baseline technical debt issues](https://github.com/logos-messaging/pm/issues/505)
-  - achieved:
-  - next:
-  - blockers:
-
 ## [Delivery — Target Architecture Agreed](2026-delivery-modular-architecture.md)
 
 - [[Deliverable] Draw the current architecture](https://github.com/logos-messaging/pm/issues/506)
@@ -78,59 +27,137 @@ title: 2026-MM-DD Messaging Weekly
   - next:
   - blockers:
 
-## [Store Sync — Hardened](2026-store-sync-reliability.md)
+## [Messaging API — Ready for Status and Chat](2026-messaging-api-ready-for-status-and-chat.md)
 
-- [[Deliverable] Check the Sync protocols specifications state](https://github.com/logos-messaging/pm/issues/508)
+- [[Deliverable] Messaging API exposes message size limits to applications](https://github.com/logos-messaging/pm/issues/522)
   - achieved:
   - next:
   - blockers:
 
-- [[Deliverable] Review implementation of Store Sync protocol](https://github.com/logos-messaging/pm/issues/469)
+- [[Deliverable] Make `nim-sds` follow the SDS specification](https://github.com/logos-messaging/nim-sds/issues/136)
   - achieved:
   - next:
   - blockers:
 
-## [Reliable Channel API — Future Decided](2026-reliable-channel-api-future-decided.md)
+## [Delivery — Maintained and Released Monthly](2026-delivery-maintenance-testnet-v05.md)
 
-- [[Deliverable] Record the decision](https://github.com/logos-messaging/pm/issues/510)
+- [[Deliverable] Release `logos-delivery` v0.42](https://github.com/logos-messaging/pm/issues/535)
+  - achieved:
+  - next:
+  - blockers:
+
+- [[Deliverable] Release `logos-delivery` v0.43](https://github.com/logos-messaging/pm/issues/536)
+  - achieved:
+  - next:
+  - blockers:
+
+- [[Deliverable] Triage security findings](https://github.com/logos-messaging/pm/issues/537)
+  - achieved:
+  - next:
+  - blockers:
+
+## [Delivery — Configuration Streamlined](2026-delivery-configuration-streamlined.md)
+
+- [[Deliverable] Agree on the configuration design](https://github.com/logos-messaging/pm/issues/532)
+  - achieved:
+  - next:
+  - blockers:
+
+- [[Deliverable] Implement the configuration in `logos-delivery`](https://github.com/logos-messaging/pm/issues/533)
+  - achieved:
+  - next:
+  - blockers:
+
+- [[Deliverable] Migrate the consumers to the new configuration](https://github.com/logos-messaging/pm/issues/534)
+  - achieved:
+  - next:
+  - blockers:
+
+## [Delivery — Resilient to Fleet Downtime](2026-delivery-fleet-downtime-resistance.md)
+
+- [[Deliverable] Add a DNS ENR tree to the `logos.dev` and `logos.test` presets](https://github.com/logos-messaging/pm/issues/539)
+  - achieved:
+  - next:
+  - blockers:
+
+- [[Deliverable] Deploy and support `/dnsaddr` for Kademlia bootstrap nodes](https://github.com/logos-messaging/pm/issues/540)
+  - achieved:
+  - next:
+  - blockers:
+
+- [[Deliverable] Remember peers across restarts](https://github.com/logos-messaging/pm/issues/541)
+  - achieved:
+  - next:
+  - blockers:
+
+## [Store Sync — DST Signed Off](2026-store-sync-dst-signed-off.md)
+
+- [[Deliverable] DST sign-off for Store Sync](https://github.com/logos-messaging/pm/issues/509)
+  - achieved:
+  - next:
+  - blockers:
+
+- [[Deliverable] Address Store Sync issues found by DST](https://github.com/logos-messaging/pm/issues/528)
+  - achieved:
+  - next:
+  - blockers:
+
+## [RLN on Logos Blockchain — Traffic Measured](2026-rln-traffic-measured.md)
+
+- [[Deliverable] Count messages with and without an RLN proof](https://github.com/logos-messaging/pm/issues/543)
+  - achieved:
+  - next:
+  - blockers:
+
+- [[Deliverable] Count content topics by migration state](https://github.com/logos-messaging/pm/issues/544)
+  - achieved:
+  - next:
+  - blockers:
+
+- [[Deliverable] Add the RLN traffic dashboard for `logos.test`](https://github.com/logos-messaging/pm/issues/545)
   - achieved:
   - next:
   - blockers:
 
 # Logos Chat
 
-## [Chat — Self-Healing Groups](2026-chat-self-healing-groups.md)
-
-- [[Deliverable] Add tools to detect and diagnose group forks](https://github.com/logos-messaging/pm/issues/511)
-  - achieved:
-  - next:
-  - blockers:
-
-- [[Deliverable] Implement fork recovery](https://github.com/logos-messaging/pm/issues/512)
-  - achieved:
-  - next:
-  - blockers:
-
-- [[Deliverable] Integrate SDS](https://github.com/logos-messaging/pm/issues/513)
-  - achieved:
-  - next:
-  - blockers:
-
-- [[Deliverable] Integrate the Ordering Policy component from AnonComms](https://github.com/logos-messaging/pm/issues/514)
-  - achieved:
-  - next:
-  - blockers:
-
-## [Chat — Accounts Persisted](2026-chat-accounts-persisted.md)
-
-- [[Deliverable] Persist accounts and installations](https://github.com/logos-messaging/pm/issues/515)
-  - achieved:
-  - next:
-  - blockers:
-
 ## [Chat — Internal Security Review Done](2026-chat-security-review.md)
 
-- [[Deliverable] Address review findings](https://github.com/logos-messaging/pm/issues/516)
+- [[Deliverable] Address security review findings](https://github.com/logos-messaging/pm/issues/516)
+  - achieved:
+  - next:
+  - blockers:
+
+## [Chat — Conversations Persisted](2026-chat-conversations-persisted.md)
+
+- [[Deliverable] Expose and Implement MLS Storage](https://github.com/logos-messaging/logos-chat/issues/112)
+  - achieved:
+  - next:
+  - blockers:
+
+- [[Deliverable] Expose persisted conversations in the Chat module and Chat UI](https://github.com/logos-messaging/pm/issues/547)
+  - achieved:
+  - next:
+  - blockers:
+
+## [Chat — Groups and Direct Conversations Hardened](2026-chat-conversations-hardened.md)
+
+- [[Deliverable] Let the user trigger fork recovery](https://github.com/logos-messaging/pm/issues/549)
+  - achieved:
+  - next:
+  - blockers:
+
+- [[Deliverable] Add DirectV2 for 1:1 conversations](https://github.com/logos-messaging/pm/issues/550)
+  - achieved:
+  - next:
+  - blockers:
+
+- [[Deliverable] Add founding signers](https://github.com/logos-messaging/pm/issues/551)
+  - achieved:
+  - next:
+  - blockers:
+
+- [[Deliverable] Complete SDS with forward secrecy](https://github.com/logos-messaging/pm/issues/552)
   - achieved:
   - next:
   - blockers:
@@ -144,17 +171,17 @@ title: 2026-MM-DD Messaging Weekly
   - next:
   - blockers:
 
-- [[Deliverable] Status: build and link Logos Delivery in status-go and status-app](https://github.com/logos-messaging/pm/issues/487)
+- [[Deliverable] Logos Delivery: close the gaps Status needs](https://github.com/logos-messaging/pm/issues/488)
   - achieved:
   - next:
   - blockers:
 
-- [[Deliverable] Messaging API: close the gaps Status needs](https://github.com/logos-messaging/pm/issues/488)
+- [[Deliverable] Status: replace logos-delivery-go with Logos Delivery in status-go](https://github.com/logos-messaging/pm/issues/489)
   - achieved:
   - next:
   - blockers:
 
-- [[Deliverable] Status: replace go-waku with Logos Delivery in status-go](https://github.com/logos-messaging/pm/issues/489)
+- [[Deliverable] Status: clean up status-go after the logos-delivery cutover](https://github.com/logos-messaging/pm/issues/531)
   - achieved:
   - next:
   - blockers:

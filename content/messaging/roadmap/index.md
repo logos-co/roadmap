@@ -31,6 +31,11 @@ We use three release stages for developer-facing APIs and libraries:
 
 Work that is still in research stage does not use these stages. Research milestones are measured by the decisions and measurements they produce, not by the features they ship.
 
+Security is continuous work, not a milestone. The Logos security team reviews our repositories periodically and reports findings as issues. In every release, Logos Delivery and Logos Chat:
+- triage every new finding: fixed, already fixed, not applicable, or planned for a release,
+- fix critical findings in that release,
+- fix high findings, or plan them before the external audit required for Mainnet.
+
 ### Testnet [v0.1](v01)
 
 - [x] [Messaging API — Developer Preview](2026-messaging-api-developer-preview.md)
@@ -60,15 +65,14 @@ Work that is still in research stage does not use these stages. Research milesto
 
 ### Testnet v0.4
 
-- [ ] [Status: Logos Delivery Integration](2026-status-logos-delivery-integration)
-- [ ] [Messaging API — General Availability](2026-messaging-api-ga.md)
-- [ ] [Delivery — Released Monthly](2026-delivery-released-monthly.md)
-- [ ] [Delivery — Technical Debt Halved](2026-delivery-technical-debt-halved.md)
+- [x] [Messaging API — General Availability](2026-messaging-api-ga.md)
+- [x] [Delivery — Released Monthly](2026-delivery-released-monthly.md)
+- [x] [Delivery — Technical Debt Halved](2026-delivery-technical-debt-halved.md)
 - [ ] [Delivery — Target Architecture Agreed](2026-delivery-modular-architecture.md)
-- [ ] [Store Sync — Hardened](2026-store-sync-reliability.md)
-- [ ] [Reliable Channel API — Future Decided](2026-reliable-channel-api-future-decided.md)
-- [ ] [Chat — Self-Healing Groups](2026-chat-self-healing-groups.md)
-- [ ] [Chat — Accounts Persisted](2026-chat-accounts-persisted.md)
+- [x] [Store Sync — Hardened](2026-store-sync-reliability.md)
+- [x] [Reliable Channel API — Future Decided](2026-reliable-channel-api-future-decided.md)
+- [x] [Chat — Self-Healing Groups](2026-chat-self-healing-groups.md)
+- [x] [Chat — Accounts Persisted](2026-chat-accounts-persisted.md)
 - [ ] [Chat — Internal Security Review Done](2026-chat-security-review.md)
 
 #### Group reliability
@@ -79,14 +83,21 @@ Reliable group chats are the main goal of Logos Chat at the moment. This is rese
 
 ### Testnet v0.5
 
-- [ ] [Messaging API — Ready for Status and Chat](2026-messaging-api-ready-for-status-and-chat.md)
-- [ ] [RLN on Logos Blockchain — DST Signed Off](2026-rln-on-logos-blockchain-dst-signed-off.md)
-- [ ] [Store Sync — DST Signed Off](2026-store-sync-dst-signed-off.md)
+- [ ] [Delivery Messaging API — Ready for Status and Chat](2026-messaging-api-ready-for-status-and-chat.md)
+- [ ] [Delivery — Maintained and Released Monthly](2026-delivery-maintenance-testnet-v05.md)
+- [ ] [Delivery — Configuration Streamlined](2026-delivery-configuration-streamlined.md)
+- [ ] [Delivery — Resilient to Fleet Downtime](2026-delivery-fleet-downtime-resistance.md)
+- [ ] [Delivery Store Sync — DST Signed Off](2026-store-sync-dst-signed-off.md)
+- [ ] [Delivery RLN on LEZ — Traffic Measured](2026-rln-traffic-measured.md)
+- [ ] [Chat — Conversations Persisted](2026-chat-conversations-persisted.md)
+- [ ] [Chat — Groups and Direct Conversations Hardened](2026-chat-conversations-hardened.md)
 
 ### Required for Mainnet
 
-- [ ] [Chat — General Availability](2026-chat-general-availability)
-- [ ] [Logos Core Integration — Phase 4](2026-logos-core-integration-phase-4.md)
-- [ ] [Support Mobile Platforms](2026-support-mobile-platforms)
-- [ ] [Status: Logos Chat Integration](2026-status-logos-chat-integration)
-- [ ] Security audit (internal security team review followed by external audit)
+- [Chat — General Availability](2026-chat-general-availability)
+- [Logos Core Integration — Phase 4](2026-logos-core-integration-phase-4.md)
+- [Support Mobile Platforms](2026-support-mobile-platforms)
+- [Status: Logos Delivery Integration](2026-status-logos-delivery-integration.md)
+- [Status: Logos Chat Integration](2026-status-logos-chat-integration)
+- Security audit (internal security team review followed by external audit)
+- Support of multiple module clients in the Delivery module ([pm#484](https://github.com/logos-messaging/pm/issues/484)): planned for Testnet v0.6.

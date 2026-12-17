@@ -39,5 +39,10 @@ In addition, the team is also working on the following post-mainnet features:
 
 ### Testnet [v0.4](v04)
 
-- [] [[v0.4-privacy-preserving-filesharing | Privacy-Preserving Filesharing v0.4 Deliverables]]
-- [] [[v0.4-logos-core-integration | Logos Core Integration v0.4 Deliverables]]
+- [x] [[v0.4-privacy-preserving-filesharing | Privacy-Preserving Filesharing v0.4 Deliverables]]
+- [x] [[v0.4-logos-core-integration | Logos Core Integration v0.4 Deliverables]]
+
+### Testnet [v0.5](v05)
+
+- [ ] [[v0.5-privacy-preserving-filesharing | Logos Core Integration v0.5 Deliverables]]
+- [ ] [[v0.5-logos-core-integration | Logos Core Integration v0.5 Deliverables]]

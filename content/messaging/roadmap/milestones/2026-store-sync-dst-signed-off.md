@@ -13,7 +13,7 @@ github: https://github.com/logos-messaging/pm/issues/527
 - 1 Delivery engineer
 - DST
 
-[Store Sync — Hardened](2026-store-sync-reliability.md) reviewed and fixed the Store Sync protocol in Testnet v0.4. DST validates it in Testnet v0.5.
+[Store Sync — Hardened](2026-store-sync-reliability.md) reviewed and fixed the Store Sync protocol in Testnet v0.4. DST validates it in Testnet v0.5. The testing is run by DST. Issues it finds are filed and triaged in this release, and only critical ones are fixed in it.
 
 ## Exit criteria
 
@@ -25,6 +25,7 @@ github: https://github.com/logos-messaging/pm/issues/527
 | Risk                           | (Accept, Own, Mitigation)                                                                     |
 | ------------------------------ | --------------------------------------------------------------------------------------------- |
 | DST findings late in the cycle | Run the first DST pass in the first half of the cycle, so there is time to fix what it finds. |
+| Security review findings       | Several [security findings](2026-delivery-maintenance-testnet-v05.md) are in Store Sync. Triage them before the DST pass. |
 
 ## Deliverables
 
@@ -38,6 +39,6 @@ github: https://github.com/logos-messaging/pm/issues/527
 
 **Owner**: Delivery Team
 
-Store Sync issues found by DST are triaged and fixed.
+Store Sync issues found by DST are filed and triaged. P0 issues are fixed in this release, the rest is planned for the next one.
 
-**Done when**: No P0 or P1 issues found by DST remain open.
+**Done when**: No P0 issues found by DST remain open, and every other issue is assigned to a release.
