@@ -17,17 +17,15 @@
 
 **FURPS**:
 
-- U6. The hash function selection (Poseidon vs Poseidon2) is exposed via the runtime configuration enum
-- R1. Poseidon2 proofs verify correctly and Poseidon behavior remains unchanged when Poseidon2 is enabled
 - R2. A mismatch between the configured resources and hash function is reported with a specific error at validation time rather than as a generic invalid proof
 
 **Checklist**:
 - [ ] Code: link to GitHub issues/PRs/Epic
 - [ ] Docs: links to README.md or other docs
 
-### Resolve Zerokit spec-conformance findings (TBD: anoncomms-pm issue)
+### Resolve Zerokit spec-conformance and security scan findings (TBD: anoncomms-pm issue)
 
-This deliverable responds to the spec-conformance findings opened as issues on [vacp2p/zerokit](https://github.com/vacp2p/zerokit/issues) on 2026-11-26.
+This deliverable responds to the spec-conformance findings opened as issues on [vacp2p/zerokit](https://github.com/vacp2p/zerokit/issues) on 2026-11-26, and to the findings of an internal security scan of Zerokit v3.1.0.
 
 **Owner**: AnonComms Zerokit
 
