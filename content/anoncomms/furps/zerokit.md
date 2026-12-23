@@ -17,11 +17,13 @@
 7. The implementation of the new Poseidon2 circuit has been completed and documented in the circom-rln repo
 8. A Zerokit release is published introducing Poseidon2 support
 9. The Zerokit API specification is updated for v3.1.0 covering Poseidon2
+10. All circuits maintained in the Zerokit track are enumerated and published in a specification
 
 ## Reliability
 
 1. Poseidon2 proofs verify correctly and Poseidon behavior remains unchanged when Poseidon2 is enabled
 2. A mismatch between the configured resources and hash function is reported with a specific error at validation time rather than as a generic invalid proof
+3. Zerokit behaves as described in the published Zerokit API specification
 
 ## Performance
 
