@@ -27,3 +27,16 @@ This milestone implements that design.
 - [ ] Code: link to GitHub issues/PRs/Epic
 - [ ] Dogfood: link to dogfooding session/artefact
 - [ ] Docs: links to README.md or other docs
+
+### Research the cost and utility of post-AI and post-quantum attacks on RLN cryptography and decide on a strategy (TBD: anoncomms-pm issue)
+
+**Owner**: AnonComms Zerokit-RLN
+
+**FURPS**:
+
+- U10. The cost of attacking the cryptographic primitives used by RLN with AI-assisted and quantum cryptanalysis is evaluated and published
+- U11. The utility to an attacker of breaking each cryptographic primitive used by RLN is evaluated and published
+- U12. A strategy for protecting RLN against AI-assisted and quantum cryptanalysis is decided and published, in alignment with the wider Logos effort
+
+**Checklist**:
+- [ ] Docs: links to README.md or other docs

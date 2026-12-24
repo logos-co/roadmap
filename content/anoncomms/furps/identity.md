@@ -29,13 +29,16 @@
 7. The registry backend choice on the Logos Blockchain (LEZ program vs dedicated Identity Zone) is evaluated and documented.
 8. Logos Chat can add its chat key to the holder's account log in the on-chain registry.
 9. Logos Chat can look up a contact's account in the on-chain registry.
+10. The cost of attacking the cryptographic primitives used by λAccount with AI-assisted and quantum cryptanalysis is evaluated and published.
+11. The utility to an attacker of breaking each cryptographic primitive used by λAccount is evaluated and published.
+12. A strategy for protecting λAccount against AI-assisted and quantum cryptanalysis is decided and published, in alignment with the wider Logos effort.
 
 <!-- ──────── post-mainnet ──────── -->
 
-10. The EoI format and disclosure model is published in a specification.
-11. The CAIP-122 binding for Logos identities is published in a specification.
-12. Holder-defined account recovery policies are published in a specification.
-13. The provenance log protocol is published in a specification.
+13. The EoI format and disclosure model is published in a specification.
+14. The CAIP-122 binding for Logos identities is published in a specification.
+15. Holder-defined account recovery policies are published in a specification.
+16. The provenance log protocol is published in a specification.
 
 ## Reliability
 

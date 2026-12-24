@@ -98,3 +98,16 @@ Hidden services are specified in this milestone. Their implementation (Mix FURPS
 
 **Checklist**:
 - [ ] Docs: links to README.md or other docs
+
+### Research the cost and utility of post-AI and post-quantum attacks on Mix cryptography and decide on a strategy (TBD: anoncomms-pm issue)
+
+**Owner**: AnonComms Mix
+
+**FURPS**:
+
+- U28. The cost of attacking the cryptographic primitives used by Mix with AI-assisted and quantum cryptanalysis is evaluated and published
+- U29. The utility to an attacker of breaking each cryptographic primitive used by Mix is evaluated and published
+- U30. A strategy for protecting Mix against AI-assisted and quantum cryptanalysis is decided and published, in alignment with the wider Logos effort
+
+**Checklist**:
+- [ ] Docs: links to README.md or other docs

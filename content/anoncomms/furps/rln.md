@@ -30,6 +30,9 @@
 7. The RLN on-chain membership and accounting design for Logos Blockchain is published in a specification
 8. Slashing of RLN rate violators is published in a specification
 9. The trusted setup ceremony process and the tooling for participants are documented and published
+10. The cost of attacking the cryptographic primitives used by RLN with AI-assisted and quantum cryptanalysis is evaluated and published
+11. The utility to an attacker of breaking each cryptographic primitive used by RLN is evaluated and published
+12. A strategy for protecting RLN against AI-assisted and quantum cryptanalysis is decided and published, in alignment with the wider Logos effort
 
 ## Reliability
 
