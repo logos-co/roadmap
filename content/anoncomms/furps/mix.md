@@ -58,6 +58,9 @@
 25. A connection management strategy for libp2p-based Logos modules, covering Mix and Logos Delivery, is published
 26. The feasibility of a separate mix network with message-size differentiation for storage-like use cases is researched and published
 27. Improved path selection for sessions and long-lived services is published in a specification
+28. The cost of attacking the cryptographic primitives used by Mix with AI-assisted and quantum cryptanalysis is evaluated and published
+29. The utility to an attacker of breaking each cryptographic primitive used by Mix is evaluated and published
+30. A strategy for protecting Mix against AI-assisted and quantum cryptanalysis is decided and published, in alignment with the wider Logos effort
 
 ## Reliability
 
