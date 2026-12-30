@@ -58,7 +58,7 @@ Hidden services are specified in this milestone. Their implementation (Mix FURPS
 - [ ] Dogfood: link to dogfooding session/artefact
 - [ ] Docs: links to README.md or other docs
 
-### Specify and implement improved path selection for sessions and long-lived services (TBD: anoncomms-pm issue)
+### [Specify and implement improved path selection for sessions and long-lived services](https://github.com/logos-co/anoncomms-pm/issues/114)
 
 **Owner**: Storage Team (primary), AnonComms Mix (support)
 
@@ -75,7 +75,7 @@ Hidden services are specified in this milestone. Their implementation (Mix FURPS
 - [ ] Dogfood: link to dogfooding session/artefact
 - [ ] Docs: links to README.md or other docs
 
-### Implement locally-weighted path selection based on configured peer trust levels (TBD: anoncomms-pm issue)
+### [Implement locally-weighted path selection based on configured peer trust levels](https://github.com/logos-co/anoncomms-pm/issues/115)
 
 **Owner**: AnonComms Mix
 
@@ -88,7 +88,7 @@ Hidden services are specified in this milestone. Their implementation (Mix FURPS
 - [ ] Dogfood: link to dogfooding session/artefact
 - [ ] Docs: links to README.md or other docs
 
-### Research a separate mix network with message-size differentiation for storage-like use cases (TBD: anoncomms-pm issue)
+### [Research a separate mix network with message-size differentiation for storage-like use cases](https://github.com/logos-co/anoncomms-pm/issues/116)
 
 **Owner**: AnonComms Mix
 
@@ -99,7 +99,7 @@ Hidden services are specified in this milestone. Their implementation (Mix FURPS
 **Checklist**:
 - [ ] Docs: links to README.md or other docs
 
-### Research the cost and utility of post-AI and post-quantum attacks on Mix cryptography and decide on a strategy (TBD: anoncomms-pm issue)
+### [Research the cost and utility of post-AI and post-quantum attacks on Mix cryptography and decide on a strategy](https://github.com/logos-co/anoncomms-pm/issues/117)
 
 **Owner**: AnonComms Mix
 

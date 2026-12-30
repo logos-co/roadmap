@@ -11,7 +11,7 @@
 
 ## Deliverables
 
-### Bump the Oracle Zone to LEZ v0.4 (TBD: anoncomms-pm issue)
+### [Bump the Oracle Zone to LEZ v0.4](https://github.com/logos-co/anoncomms-pm/issues/118)
 
 **Owner**: AnonComms Oracle
 
@@ -25,7 +25,7 @@
 - [ ] Code: link to GitHub issues/PRs/Epic
 - [ ] Dogfood: link to dogfooding session/artefact
 
-### Update the LON specification and research signatureless observations (TBD: anoncomms-pm issue)
+### [Update the LON specification and research signatureless observations](https://github.com/logos-co/anoncomms-pm/issues/119)
 
 **Owner**: AnonComms Oracle
 
@@ -38,7 +38,7 @@
 - [ ] Specs: link to specs and/or API definition
 - [ ] Docs: links to README.md or other docs
 
-### Implement end-to-end tests for the Oracle Zone (TBD: anoncomms-pm issue)
+### [Implement end-to-end tests for the Oracle Zone](https://github.com/logos-co/anoncomms-pm/issues/120)
 
 **Owner**: AnonComms Oracle
 

@@ -12,7 +12,7 @@
 
 ## Deliverables
 
-### Investigate benchmark and simulation results and propose improvements to the service discovery implementation and protocol (TBD: anoncomms-pm issue)
+### [Investigate benchmark and simulation results and propose improvements to the service discovery implementation and protocol](https://github.com/logos-co/anoncomms-pm/issues/108)
 
 **Owner**: AnonComms Discovery
 
@@ -24,7 +24,7 @@
 - [ ] Specs: link to specs and/or API definition
 - [ ] Docs: links to README.md or other docs
 
-### Implement service discovery improvements identified from benchmarks and simulations (TBD: anoncomms-pm issue)
+### [Implement service discovery improvements identified from benchmarks and simulations](https://github.com/logos-co/anoncomms-pm/issues/109)
 
 This deliverable starts from the one finding already known, the waiting time penalty for services colocated at the same IP address.
 Further findings are expected from ongoing simulations and may need implementation, specification or protocol changes.
@@ -41,7 +41,7 @@ Further findings are expected from ongoing simulations and may need implementati
 - [ ] Dogfood: link to dogfooding session/artefact
 - [ ] Docs: links to README.md or other docs
 
-### Benchmark service discovery against discv5 in more sophisticated simulations (TBD: anoncomms-pm issue)
+### [Benchmark service discovery against discv5 in more sophisticated simulations](https://github.com/logos-co/anoncomms-pm/issues/110)
 
 This deliverable continues the Testnet v0.4 benchmarking with more sophisticated simulations, including sparse service lookup under different conditions.
 
@@ -58,7 +58,7 @@ This deliverable continues the Testnet v0.4 benchmarking with more sophisticated
 - [ ] Code: link to GitHub issues/PRs/Epic
 - [ ] Docs: links to README.md or other docs
 
-### Investigate reintroducing random-walk discovery to complement service-based discovery (TBD: anoncomms-pm issue)
+### [Investigate reintroducing random-walk discovery to complement service-based discovery](https://github.com/logos-co/anoncomms-pm/issues/111)
 
 **Owner**: AnonComms Discovery
 

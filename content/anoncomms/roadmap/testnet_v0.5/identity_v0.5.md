@@ -16,7 +16,7 @@ The registry backend choice and the registry interface specification are deferre
 
 ## Deliverables
 
-### Research the cost and utility of post-AI and post-quantum attacks on λAccount cryptography and decide on a strategy (TBD: anoncomms-pm issue)
+### [Research the cost and utility of post-AI and post-quantum attacks on λAccount cryptography and decide on a strategy](https://github.com/logos-co/anoncomms-pm/issues/112)
 
 **Owner**: AnonComms Identity (primary), Messaging Chat (support)
 
@@ -28,7 +28,7 @@ The registry backend choice and the registry interface specification are deferre
 **Checklist**:
 - [ ] Docs: links to README.md or other docs
 
-### Use on-chain λAccounts in Logos Chat (TBD: anoncomms-pm issue)
+### [Use on-chain λAccounts in Logos Chat](https://github.com/logos-co/anoncomms-pm/issues/113)
 
 **Owner**: Messaging Chat (primary), AnonComms Identity (review)
 

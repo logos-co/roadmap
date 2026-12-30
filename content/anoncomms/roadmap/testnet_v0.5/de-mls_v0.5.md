@@ -15,7 +15,7 @@ and hardening de-MLS commit ordering on SDS by improving the SDS-based ordering 
 
 ## Deliverables
 
-### Harden the de-MLS integration in libchat (TBD: anoncomms-pm issue)
+### [Harden the de-MLS integration in libchat](https://github.com/logos-co/anoncomms-pm/issues/106)
 
 **Owner**: AnonComms de-MLS
 
@@ -29,7 +29,7 @@ and hardening de-MLS commit ordering on SDS by improving the SDS-based ordering 
 - [ ] Dogfood: link to dogfooding session/artefact
 - [ ] Docs: links to README.md or other docs
 
-### Harden de-MLS commit ordering on SDS (TBD: anoncomms-pm issue)
+### [Harden de-MLS commit ordering on SDS](https://github.com/logos-co/anoncomms-pm/issues/107)
 
 **Owner**: AnonComms de-MLS (primary), Messaging Chat (support)
 
