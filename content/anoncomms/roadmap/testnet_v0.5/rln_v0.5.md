@@ -14,7 +14,7 @@ This milestone implements that design.
 
 ## Deliverables
 
-### Implement the RLN Membership Zone on Logos Blockchain with accounting on LEZ (TBD: anoncomms-pm issue)
+### [Implement the RLN Membership Zone on Logos Blockchain with accounting on LEZ](https://github.com/logos-co/anoncomms-pm/issues/121)
 
 **Owner**: AnonComms Zerokit-RLN
 
@@ -28,7 +28,7 @@ This milestone implements that design.
 - [ ] Dogfood: link to dogfooding session/artefact
 - [ ] Docs: links to README.md or other docs
 
-### Research the cost and utility of post-AI and post-quantum attacks on RLN cryptography and decide on a strategy (TBD: anoncomms-pm issue)
+### [Research the cost and utility of post-AI and post-quantum attacks on RLN cryptography and decide on a strategy](https://github.com/logos-co/anoncomms-pm/issues/122)
 
 **Owner**: AnonComms Zerokit-RLN
 

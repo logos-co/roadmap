@@ -23,7 +23,7 @@
 - [ ] Code: link to GitHub issues/PRs/Epic
 - [ ] Docs: links to README.md or other docs
 
-### Resolve Zerokit spec-conformance and security scan findings (TBD: anoncomms-pm issue)
+### [Resolve Zerokit spec-conformance and security scan findings](https://github.com/logos-co/anoncomms-pm/issues/123)
 
 This deliverable responds to the spec-conformance findings opened as issues on [vacp2p/zerokit](https://github.com/vacp2p/zerokit/issues) on 2026-11-26, and to the findings of an internal security scan of Zerokit v3.1.0.
 
@@ -37,7 +37,7 @@ This deliverable responds to the spec-conformance findings opened as issues on [
 - [ ] Code: link to GitHub issues/PRs/Epic
 - [ ] Docs: links to README.md or other docs
 
-### Specify all Zerokit circuits (TBD: anoncomms-pm issue)
+### [Specify all Zerokit circuits](https://github.com/logos-co/anoncomms-pm/issues/124)
 
 This deliverable enumerates and hardens all circuits ahead of a joint trusted setup ceremony planned within the next few months.
 
@@ -50,7 +50,7 @@ This deliverable enumerates and hardens all circuits ahead of a joint trusted se
 **Checklist**:
 - [ ] Specs: link to specs and/or API definition
 
-### Zerokit maintenance (TBD: anoncomms-pm issue)
+### [Zerokit maintenance](https://github.com/logos-co/anoncomms-pm/issues/125)
 
 **Owner**: AnonComms Zerokit
 
